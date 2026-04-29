@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects — Portfolio</title>
+  <title>Projects — Aj L. / AndyParmesan</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet" />
@@ -469,14 +469,14 @@
 <div class="wrap">
   <div class="topbar">
     <div class="topbar-dot"></div>
-    <div class="topbar-path">~/<span id="username-path">username</span>/projects</div>
+    <div class="topbar-path">~/<span id="username-path">AndyParmesan</span>/projects</div>
   </div>
 
   <!-- ── HERO ──────────────────────────────────────── -->
   <section class="hero">
     <div>
       <div class="hero-eyebrow">Portfolio</div>
-      <h1>My <em>Work</em><br>&amp; Projects.</h1>
+      <h1>Aj L. —<br><em>Projects</em>.</h1>
       <p class="hero-sub" id="hero-sub">Enter your GitHub username below to load your repositories alongside any custom projects you've pinned.</p>
     </div>
     <div class="hero-stats">
@@ -753,8 +753,10 @@
     if (e.key === 'Enter') loadGitHub();
   });
 
-  /* ─── INIT CUSTOM RENDER ──────────────────────────────────────── */
+  /* ─── AUTO-LOAD ───────────────────────────────────────────────── */
+  document.getElementById('gh-input').value = 'AndyParmesan';
   renderCustom();
+  loadGitHub();
 </script>
 </body>
 </html>
